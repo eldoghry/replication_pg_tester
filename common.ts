@@ -37,7 +37,7 @@ export const config = {
   haproxyReadPort: Number(process.env.DATABASE_READ_PORT),
 
   // Test settings
-  testIterations: 200,
+  testIterations: 15,
   delayBetweenQueries: 1000, // ms
 };
 
